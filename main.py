@@ -1,1 +1,1 @@
-print("Python Command Center - Andyscommits")
+print("Python Command Center")
