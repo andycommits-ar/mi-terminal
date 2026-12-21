@@ -1,1 +1,1 @@
-print("Python Command Center")
+print("PYTHON COMMAND CENTER")
