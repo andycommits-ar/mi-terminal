@@ -1,3 +1,5 @@
 print("====================================")
 print("PYTHON COMMAND CENTER")
 print("====================================")
+print()
+print("Bienvenido a tu centro de comandos.")
